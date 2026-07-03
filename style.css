@@ -1,0 +1,21 @@
+#input{
+    margin: 10px;
+}
+
+#listoption{
+    margin: 10px;
+}
+
+#table{
+    margin: 10px;
+}
+
+th,td{
+    padding: 5px;
+}
+
+button:hover{
+    cursor: pointer;
+    color: white;
+    background-color: black;
+}
